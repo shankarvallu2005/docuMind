@@ -18,10 +18,13 @@
     "express": "^4.21.2",
     "groq-sdk": "^1.6.0",
     "multer": "^2.5.0",
-    "pdf-parse": "^2.4.5"
+    "pdf-parse": "^2.4.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "concurrently": "^9.1.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.2.5",
     "vite": "^6.4.6"
   }
 }

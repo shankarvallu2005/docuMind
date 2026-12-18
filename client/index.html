@@ -7,93 +7,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/src/styles.css" />
   </head>
   <body>
-    <div class="app-shell">
-      <!-- Sidebar -->
-      <aside class="sidebar" id="sidebar">
-        <div class="brand">
-          <div class="brand-mark">D</div>
-          <div>
-            <div class="brand-name">DocuMind</div>
-            <div class="brand-tag">AI Document Assistant</div>
-          </div>
-        </div>
-
-        <button class="new-chat-btn" id="newChatBtn">
-          <span class="plus">+</span> New document
-        </button>
-
-        <div class="history-section">
-          <div class="history-head">
-            <span>Recent chats</span>
-            <button id="clearHistoryBtn" class="text-btn" title="Clear history">Clear</button>
-          </div>
-          <div id="historyList" class="history-list"></div>
-        </div>
-
-        <div class="sidebar-footer">
-          <label class="toggle-row">
-            <span>Incognito mode</span>
-            <input type="checkbox" id="incognitoToggle" />
-            <span class="toggle-ui"></span>
-          </label>
-          <div class="incognito-note">Private chats are not saved or shown in history.</div>
-        </div>
-      </aside>
-
-      <!-- Main -->
-      <main class="main">
-        <header class="topbar">
-          <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
-          <div class="topbar-title" id="topbarTitle">New conversation</div>
-          <div class="status-pill" id="statusPill"><span class="dot"></span> Ready</div>
-        </header>
-
-        <div class="chat-area" id="chatArea">
-          <div class="empty-state" id="emptyState">
-            <div class="empty-icon">📄</div>
-            <h1>Ask anything about your document</h1>
-            <p>Upload a PDF or TXT file, then ask questions, get summaries, extract action items, and more.</p>
-            <div class="sample-cards">
-              <button class="sample-card" data-sample="resume">📄 Resume</button>
-              <button class="sample-card" data-sample="jd">💼 Job description</button>
-              <button class="sample-card" data-sample="chat">💬 WhatsApp chat</button>
-              <button class="sample-card" data-sample="meeting">📝 Meeting notes</button>
-            </div>
-          </div>
-          <div id="messages" class="messages"></div>
-        </div>
-
-        <div class="composer-wrap">
-          <div class="insight-bar" id="insightBar" hidden>
-            <span class="insight-label">Quick insights:</span>
-            <button class="chip" data-insight="summary">Summary</button>
-            <button class="chip" data-insight="keypoints">Key points</button>
-            <button class="chip" data-insight="roles">Roles</button>
-            <button class="chip" data-insight="actions">Action items</button>
-          </div>
-
-          <div class="upload-strip" id="uploadStrip">
-            <label class="upload-btn">
-              <input type="file" id="fileInput" accept=".pdf,.txt,application/pdf,text/plain" hidden />
-              <span class="upload-icon">⬆</span>
-              <span id="uploadLabel">Upload PDF or TXT</span>
-            </label>
-            <span class="file-meta" id="fileMeta"></span>
-          </div>
-
-          <form id="askForm" class="composer">
-            <button type="button" class="mic-btn" id="micBtn" title="Speak your question">🎤</button>
-            <textarea id="questionInput" rows="1" placeholder="Ask a question about your document…" disabled></textarea>
-            <button type="submit" class="send-btn" id="sendBtn" disabled>Send ➤</button>
-          </form>
-          <div class="composer-note">Answers are grounded in your document and powered by Groq. Press Enter to send, Shift+Enter for a new line.</div>
-        </div>
-      </main>
-    </div>
-
-    <script type="module" src="/src/app.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
