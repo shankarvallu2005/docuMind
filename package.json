@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:client\"",
-    "dev:server": "node --watch server/index.js",
+    "dev:server": "node server/index.js",  
     "dev:client": "vite --config vite.config.js",
     "start": "node server/index.js",
     "build": "vite build",
