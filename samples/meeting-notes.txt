@@ -1,0 +1,31 @@
+Google Meet Summary — Q3 Product Sync
+Date: 12 December 2026
+Attendees: Priya (Product Lead), Marcus (Engineering), Elena (Design), Tom (Marketing)
+
+Agenda: Review Q3 progress, discuss the onboarding redesign, and align on launch timeline.
+
+Discussion:
+- The new onboarding flow reduced drop-off by 18% in beta testing.
+- Elena presented updated wireframes for the mobile sign-up screens. Feedback: simplify the password step.
+- Marcus reported that the notifications service migration is 80% complete. Two edge cases remain around push delivery on iOS.
+- Priya raised concern that the launch date may slip if the design assets are not finalized by 18 December.
+
+Decisions made:
+1. Launch is scheduled for 15 January 2027, pending sign-off on design assets.
+2. The team will use a phased rollout: 10% of users in week one, 50% in week two, 100% in week three.
+3. The password step in onboarding will be simplified before launch.
+
+Action items:
+- Elena: finalize mobile sign-up wireframes by 18 December.
+- Marcus: resolve iOS push notification edge cases by 8 January 2027.
+- Tom: prepare launch announcement blog post and social copy by 10 January 2027.
+- Priya: confirm phased rollout metrics dashboard with analytics team by 20 December.
+
+Deadlines to note:
+- 18 December 2026: design assets final.
+- 8 January 2027: notifications bugs fixed.
+- 10 January 2027: marketing content ready.
+- 15 January 2027: public launch.
+
+Open questions:
+- Should the phased rollout include enterprise accounts? To be decided by Priya next week.

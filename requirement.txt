@@ -1,0 +1,40 @@
+Problem Statement
+Build an AI-powered document assistant that allows users to upload PDF or TXT files and ask questions about their contents. Users can
+request summaries, identify important information, understand roles and responsibilities, extract action items, and get suggestions based on
+the uploaded document. Questions can be submitted through text or voice, and responses must be displayed as text and spoken aloud.
+5. Example Use Cases
+The platform should work with different kinds of documents. Here are some possible real-world uses:
+Document uploaded What users can ask
+Resume Upload a resume and ask for likely interview questions based on skills, projects, and experience.
+Job description (JD) Upload a JD as a TXT file and ask for expected interview questions, key skills, or topics to prepare.
+WhatsApp group chat export Ask how many times your name was mentioned, which messages need a reply, what tasks were assigned to you,
+and request a suggested response.
+Google Meet summary / notes Get a meeting overview, decisions made, your action items, and tasks or deadlines assigned to you.
+Key idea: The assistant must understand the uploaded content and answer questions specific to it. These are examples—the
+platform should also work with other PDF and TXT documents.
+1. Core Requirements
+Feature Expected functionality
+Upload & process Upload PDF/TXT files and extract readable text.
+Ask questions Submit prompts through a text area or speech.
+AI answers Send document context + prompt to an LLM; answers must be grounded in the document.
+Text + speech Display the answer and read it aloud.
+Backend security All LLM requests must go through your backend. Never expose API keys in frontend code.
+2. Bonus Features (Optional)
+Feature What you can add
+Multilingual Ask and receive answers in different languages.
+Chat history Save and revisit conversations using LocalStorage or MongoDB.
+Incognito mode Do not save or display conversations from private sessions.
+Document insights Extract summaries, key points, roles, responsibilities, action items and deadlines.
+Voice controls Play, pause, repeat, stop, and interrupt spoken responses.
+3. Technology Stack
+Frontend: React preferred; HTML/CSS/vanilla JavaScript and DOM are also allowed. Backend: Node.js + Express (mandatory).
+File handling: Multer + PDF parsing library + TXT reading. LLM: Gemini or OpenAI, called only from backend.
+Speech: Web Speech API or equivalent. Database: MongoDB optional; LocalStorage is acceptable for history.
+4. Architecture
+Frontend — upload file, capture text/voice, display/play response
+↓
+Node.js + Express backend — validate, extract text, protect credentials
+↓
+LLM API — Gemini / OpenAI
+↓
+Backend returns response to frontend
